@@ -453,7 +453,7 @@ const EXTERNAS = [
       `<td style="text-align:right" class="${yoy >= 0 ? 'up' : 'dn'}">${yoy >= 0 ? '▲ +' : '▼ '}${Math.abs(yoy).toFixed(1)}%</td>`;
     tbody.appendChild(tr);
   });
-  [...EXTERNAS].sort((a, b) => (b.h1_2026 - a.h1_2026)).forEach(e => {
+  [...EXTERNAS].sort((a, b) => EXT_PENDIENTE ? (b.h1_2026 - a.h1_2026) : (b.vasosJul - a.vasosJul)).forEach(e => {
     const m25 = EXT_PENDIENTE ? 0 : e.jul2025, m26 = EXT_PENDIENTE ? 0 : e.vasosJul;
     const eyoy = ((e.h1_2026 + m26) - (e.h1_2025 + m25)) / (e.h1_2025 + m25) * 100;
     const tr = document.createElement('tr');
