@@ -336,7 +336,7 @@ const MESES =['Octubre','Noviembre','Diciembre'];
 const MES_V =[12710,14996,4342];
 const MES_C =['#94a3b8','#7C3AED','#9333ea'];
 
-drawBar('cSem',{labels:SEMS,values:SEM_V,colors:SEM_C,topLabels:SEM_P,min:1000,height:260});
+drawBar('cSem',{labels:SEMS,values:SEM_V,colors:SEM_C,topLabels:SEM_P,min:0,height:260});
 drawBar('cMes',{labels:MESES,values:MES_V,colors:MES_C,min:0,height:180});
 
 // ══ DOW ═══════════════════════════════════════════════
@@ -489,7 +489,7 @@ drawStackedBar('cColores',{labels:COLOR_CAP.labels,datasets:COLOR_CAP.datasets,h
 })();
 
 window.addEventListener('resize',()=>{
-  drawBar('cSem',{labels:SEMS,values:SEM_V,colors:SEM_C,topLabels:SEM_P,min:1000,height:260});
+  drawBar('cSem',{labels:SEMS,values:SEM_V,colors:SEM_C,topLabels:SEM_P,min:0,height:260});
   drawBar('cMes',{labels:MESES,values:MES_V,colors:MES_C,min:0,height:180});
   drawStackedBar('cColores',{labels:COLOR_CAP.labels,datasets:COLOR_CAP.datasets,height:260});
 });
