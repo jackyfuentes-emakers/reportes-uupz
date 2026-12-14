@@ -104,6 +104,7 @@ canvas{display:block;width:100%!important}
 @media(max-width:1100px){.kpi-row{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:900px){.kpi-row,.g2,.g3,.g2b{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.kpi-row,.g2,.g3,.g2b{grid-template-columns:1fr}}
+.acct-badge{display:inline-block;padding:2px 8px;border-radius:8px;font-size:10px;font-weight:700;background:#f1f5f9;color:#111827;border:1px solid #e2e8f0;margin-left:6px}
 </style>
 </head>
 <body>
@@ -208,6 +209,34 @@ canvas{display:block;width:100%!important}
     <div class="card-t"><span class="ct-dot" style="background:var(--amber)"></span>Vasos por mes</div>
     <canvas id="cMes" height="180"></canvas>
   </div>
+</div>
+
+<!-- CUENTAS SHEIN -->
+<div class="div"><div class="div-l"></div><span class="div-s">Desglose por cuenta SHEIN</span><div class="div-l"></div></div>
+<div class="card" style="margin-bottom:18px">
+  <div class="card-t"><span class="ct-dot"></span>Vasos y pedidos por cuenta — Oct–Nov–Dic 2026 (Dic al 13)</div>
+  <table class="st">
+    <thead><tr>
+      <th>Cuenta</th><th>Oct Pedidos</th><th>Oct Vasos</th><th>Nov Pedidos</th><th>Nov Vasos</th><th>Dic Pedidos</th><th>Dic Vasos</th><th>Total Vasos</th><th>% del total</th>
+    </tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>SHEIN UUPZ</strong><span class="acct-badge">cuenta principal</span></td>
+        <td>3,893</td><td>56,040</td><td>3,524</td><td>51,650</td><td>807</td><td>11,670</td><td><strong>119,360</strong></td><td>82.8%</td>
+      </tr>
+      <tr>
+        <td><strong>SHEIN EMAKERS</strong></td>
+        <td>78</td><td>1,810</td><td>813</td><td>19,458</td><td>140</td><td>3,612</td><td><strong>24,880</strong></td><td>17.2%</td>
+      </tr>
+      <tr class="tr">
+        <td>Total SHEIN</td>
+        <td>3,971</td><td>57,850</td><td>4,337</td><td>71,108</td><td>947</td><td>15,282</td><td><strong>144,240</strong></td><td>100%</td>
+      </tr>
+    </tbody>
+  </table>
+  <p style="font-size:10px;color:var(--muted);margin-top:8px;padding-top:6px;border-top:1px solid #f3f4f6">
+    Neto sin IVA del trimestre: UUPZ $1,457,152 ($12.21/vaso · ~14.5 vasos/pedido) · EMAKERS $335,389 ($13.48/vaso · ~24.1 vasos/pedido). Fuente: hoja BASE, columna CUENTA, cruzada con ACTUALIZADO (sin reembolsos).
+  </p>
 </div>
 
 <!-- YoY 2025 vs 2026 -->
